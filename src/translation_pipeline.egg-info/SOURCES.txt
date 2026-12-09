@@ -1,8 +1,0 @@
-pyproject.toml
-src/translation_pipeline/__init__.py
-src/translation_pipeline/config.py
-src/translation_pipeline.egg-info/PKG-INFO
-src/translation_pipeline.egg-info/SOURCES.txt
-src/translation_pipeline.egg-info/dependency_links.txt
-src/translation_pipeline.egg-info/requires.txt
-src/translation_pipeline.egg-info/top_level.txt

@@ -9,3 +9,4 @@ __pycache__/
 
 # Pipeline outputs
 outputs/
+*.egg-info/
